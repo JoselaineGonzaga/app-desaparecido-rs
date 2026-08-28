@@ -1,0 +1,6 @@
+{
+  "name": "Desaparecidos RS - Reconhecimento Facial",
+  "description": "Sistema de consulta e reconhecimento facial biométrico para identificação de pessoas desaparecidas no Rio Grande do Sul.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
